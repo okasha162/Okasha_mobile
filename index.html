@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07111d">
+  <meta name="description" content="Okasha's Masterpiece mobile voice assistant">
+  <title>OKASHA'S MASTERPIECE</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true"><span>O</span></div>
+      <div class="brand-copy">
+        <div class="eyebrow">PERSONAL ASSISTANT</div>
+        <h1>OKASHA'S <span>MASTERPIECE</span></h1>
+      </div>
+      <div class="connection" id="connectionState"><i></i><span>CHECKING</span></div>
+    </header>
+
+    <section class="hero panel">
+      <div class="hero-copy">
+        <div class="overline">MOBILE EDITION <span class="live-dot"></span></div>
+        <h2>Your assistant.<br><em>Your command.</em></h2>
+        <p>Open the app, start listening, then say <strong>“Okasha”</strong> followed by your command.</p>
+      </div>
+      <div class="orb" aria-hidden="true"><div class="orb-core"></div><div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div></div>
+    </section>
+
+    <section class="voice-panel panel">
+      <div class="section-row">
+        <div>
+          <div class="section-kicker">VOICE CONTROL</div>
+          <h3 id="voiceStatus">Ready when you are</h3>
+        </div>
+        <label class="language-wrap" for="languageSelect">
+          <span>LANGUAGE</span>
+          <select id="languageSelect" aria-label="Speech language">
+            <option value="en-US">English (US)</option>
+            <option value="en-GB">English (UK)</option>
+          </select>
+        </label>
+      </div>
+      <button class="listen-button" id="listenButton" type="button">
+        <span class="mic-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" role="img"><path d="M12 14a3.5 3.5 0 0 0 3.5-3.5v-5a3.5 3.5 0 1 0-7 0v5A3.5 3.5 0 0 0 12 14Z"/><path d="M19 10.5a7 7 0 0 1-14 0M12 17.5V22m-4 0h8"/></svg>
+        </span>
+        <span class="listen-label" id="listenLabel">START LISTENING</span>
+        <span class="listen-sub" id="listenSub">Microphone starts only after you tap</span>
+      </button>
+      <div class="heard-box">
+        <span class="heard-label">WHAT I HEARD</span>
+        <p id="heardText">Nothing yet. Your microphone is off.</p>
+      </div>
+      <div class="tip-line"><span class="tip-icon">✦</span><span id="wakeHint">Say “Okasha”, pause, then speak your command.</span></div>
+    </section>
+
+    <section class="command-panel panel">
+      <div class="section-kicker">TYPE A COMMAND</div>
+      <form id="commandForm" class="command-form">
+        <input id="commandInput" type="text" autocomplete="off" placeholder="Try: what time is it" aria-label="Type a command">
+        <button type="submit" class="send-button" aria-label="Send command">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 16-8-5 16-3-6-8-2Z"/><path d="m12 14 4-5"/></svg>
+        </button>
+      </form>
+      <div class="quick-title">QUICK COMMANDS</div>
+      <div class="quick-grid">
+        <button type="button" class="quick-chip" data-command="what time is it"><span>◷</span> Time</button>
+        <button type="button" class="quick-chip" data-command="what is the date"><span>▦</span> Date</button>
+        <button type="button" class="quick-chip" data-command="battery status"><span>▰</span> Battery</button>
+        <button type="button" class="quick-chip" data-command="help"><span>✧</span> Help</button>
+      </div>
+    </section>
+
+    <section class="activity-panel panel">
+      <div class="section-row activity-heading">
+        <div><div class="section-kicker">ACTIVITY</div><h3>Conversation</h3></div>
+        <button class="clear-button" id="clearButton" type="button">CLEAR</button>
+      </div>
+      <div class="conversation" id="conversation" aria-live="polite" aria-relevant="additions">
+        <div class="message assistant-message"><span class="message-tag">OKASHA</span><p>Okasha's Masterpiece mobile is ready. Tap Start Listening or type a command.</p></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span class="footer-mark">O</span>
+      <span>LISTENING STOPS WHEN YOU LEAVE THE APP</span>
+      <span class="version">MOBILE 1.0</span>
+    </footer>
+    <p class="privacy-note">Voice recognition is provided by your browser/device and may use an online speech service. Typed time, date, and help commands work without internet. Online answers need an internet connection.</p>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Okasha's Masterpiece",
+  "short_name": "Okasha",
+  "description": "A lightweight voice-first assistant for Android.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07111d",
+  "theme_color": "#07111d",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
